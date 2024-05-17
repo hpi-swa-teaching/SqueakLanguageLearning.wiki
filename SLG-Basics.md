@@ -1,8 +1,9 @@
 Welcome to the SqueakLanguageLearning wiki!
 
 
-# How do I open the app? 
-Open the workspace and execute `SLGApp open`.
+# How do I open the app?
+In the Squeak-Menubar go to Apps -> SqueakLingo.
+(Open the workspace and execute `SLGApp open`).
 
 # How is the app launched? 
 1. SLGApp calls the `open` method to create a new instance of SLGHomePage. 
