@@ -1,6 +1,4 @@
-# Coding Standards by SqueakLanguageLearning Team
-
-## Code
+# Code
 1. **Method Construction**:<br>
 Methodname with parameters <br>
 Commentary (if neccessary)<br>
@@ -22,7 +20,7 @@ Methodcode<br>
     `super initialize.`<br><br>
     `code ...`<br>
 
-## Commit-Messages
+# Commit-Messages
 `[User Story Title]: (<type>)<description>`
 
 **User Story Title**:
