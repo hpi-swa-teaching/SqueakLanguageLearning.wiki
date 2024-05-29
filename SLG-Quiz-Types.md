@@ -17,7 +17,7 @@ on: SLGSubPage new openInWorld.         "where this feature will be positioned"
 
 
 ### 2. True and False Quiz type
-This method is the same as above, just `withSingleChoice: true` is different, since it should be a single choice(true or false)
+This method is the same as above, just `withSingleChoice: true` is different, since it should be a single choice(true or false) quiz
 ```smalltalk 
 SLGMultipleChoice 
 newMultipleChoiceWithDescription: 'All multiples of 6 are also multiples of 3'  
