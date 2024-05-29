@@ -11,7 +11,6 @@ withAnswers: #(true true false)         "its coresponding with the answer list, 
 withSingleChoice: false                 "to distinguish between multiple choices and true & false quiz"
 on: SLGSubPage new openInWorld.         "where this feature will be positioned"
 ```
-Preview from 
 <p align="center">
 <img width="450" alt="trueFalse" src="https://github.com/hpi-swa-teaching/SqueakLanguageLearning/assets/40808293/774656bc-d9ba-4c79-b59a-4786fc11b98a">
 </p>
