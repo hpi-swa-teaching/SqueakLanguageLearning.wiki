@@ -6,7 +6,7 @@ Empty line<br>
 Local Variables<br>
 Methodcode<br>
 
-1. Always using prefix a/an for parameters, e.g. `aSymbol`, `anOrderedCollection`<br>
+1. Always using prefix **a/an + data type** for parameter names, e.g. `aSymbol`, `anOrderedCollection`<be>. Please make sure the data type in the name is just the class name and not an explanatory text about its role (eg. use `aString` instead of `aDescription`, unless `Description` is a class name.)
 
 2. No dot at the end of the last line of a method
 
