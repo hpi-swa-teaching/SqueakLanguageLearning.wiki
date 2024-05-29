@@ -6,8 +6,8 @@ and you can call the features as shown below using different parameters:
 ```smalltalk 
 SLGMultipleChoice 
 newMultipleChoiceWithDescription: 'Which colors are used for traffic light?'  
-withQuestions: #('Red' 'Green' 'Pink')  "Here the answer list user can choose"
-withAnswers: #(true true false)         "Its coresponding with the answer list, with this example Red and Green are true, and Pink is false"
+withQuestions: #('Red' 'Green' 'Pink')  "answer list, user can choose"
+withAnswers: #(true true false)         "its coresponding with the answer list, with this example Red and Green are true, and Pink is false"
 withSingleChoice: false                 "to distinguish between multiple choices and true & false quiz"
 on: SLGSubPage new openInWorld.         "where this feature will be positioned"
 ```
