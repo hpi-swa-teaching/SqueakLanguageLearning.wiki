@@ -1,7 +1,7 @@
-We have 4 different kinds of Quiz types, 
+We have 4 different kinds of exercise types, 
 and you can call the features as shown below using different parameters:
 
-### 1. Multiple Choice Quiz type
+### 1. Multiple Choice exercise type
 
 ```smalltalk 
 SLGMultipleChoice 
@@ -17,8 +17,8 @@ preview from above code
 </p>
 
 
-### 2. True and False Quiz type
-This method is the same as above, just `withSingleChoice: true` is different, since it should be a single choice(true or false) quiz
+### 2. True and False exercise type
+This method is the same as above, just `withSingleChoice: true` is different, since it should be a single choice(true or false) exercise
 ```smalltalk 
 SLGMultipleChoice 
 newMultipleChoiceWithDescription: 'All multiples of 6 are also multiples of 3'  
@@ -33,7 +33,7 @@ preview from above code
 </p>
 
 
-### 3. Fill in the blanks Quiz type
+### 3. Fill in the blanks exercise type
 ```smalltalk 
 SLGGapText 
 newGapText: 'Everything in Squeak is xx'  "The sentence will be shown to the user"
@@ -44,7 +44,7 @@ preview from above code
 <img width="450" alt="fillBlank" src="https://github.com/hpi-swa-teaching/SqueakLanguageLearning/assets/40808293/20aa1795-57d6-4b56-9922-0ee15694dcb7">
 </p>
 
-### 4. Drag abd Drop Quiz type
+### 4. Drag abd Drop exercise type
 ```smalltalk 
 "On a progress"
 ```
