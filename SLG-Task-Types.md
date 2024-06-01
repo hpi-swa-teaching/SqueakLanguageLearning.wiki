@@ -36,6 +36,7 @@ ui := SLGMultipleChoiceUI newMultipleChoiceUIwithTask: task
 # Single Choice
 - inherits from `MultipleChoice`
 - lets the User only choose from one option
+- can easily be used to create **True-And-False**-Questions
 - uses another constructor for creating the Toggle-Buttons, that allows an additional Parameter to change the behaviour of the buttons
 
 ## Creation
