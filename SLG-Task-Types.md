@@ -32,6 +32,7 @@ To create a Task, create an Instance of Task-Class first and then create an Inst
 - in addition to Base Choice this type also prints a percentage, when answers are submitted
 - `isSingleChoice` returns `false`
 ### Creation
+**General**:
 ````
 task := SLGMultipleChoiceTask 
 newMultipleChoiceWithQuestion: aString
@@ -39,6 +40,7 @@ withOptions: Array of Strings
 withAnswers: Array of Boolean (true for correct option, false for wrong option).
 ui := SLGMultipleChoiceUI newMultipleChoiceUIwithTask: task
 ````
+**Example**:
 ````
 task := SLGMultipleChoiceTask 
 newMultipleChoiceWithQuestion: 'Do you really like Squeak?'
@@ -56,6 +58,7 @@ ui := SLGMultipleChoiceUI newMultipleChoiceUIwithTask: task
 - can easily be used to create **True-And-False**-Questions
 
 ### Creation
+**Example**:
 ````
 task := SLGSingleChoiceTask
 newSingleChoiceWithQuestion: 'Do you like Squeak?'
@@ -71,6 +74,7 @@ ui := SLGSingleChoiceUI newSingleChoiceUIwithTask: task
 ## Additional Parameter
 - `cloze`: a Text with gaps (String)
 ## Creation
+**General**:
 ````
 task := SLGClozeTask
 newClozeWithQuestion: aString
@@ -78,6 +82,7 @@ withCloze: aString containg 'xx'
 withAnswer: aString that replaces 'xx' with the actual answer.
 ui := SLGClozeUI newClozeUIwithTask: task
 ````
+**Example**:
 ````
 task := SLGClozeTask
 newClozeWithQuestion: ''
