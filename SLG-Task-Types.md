@@ -6,9 +6,11 @@ Each Task-Type has
 |Instance Variable|Location|Purpose|
 |---|---|---|
 |`taskDescription`|TaskView class side|Telling User what to do|
-|`question`|Task instance side|Additional Information, actual question in `MultipleChoice`|
+|`question`|Task instance side|_Optional_ Additional Information or instruction for the task|
+|`code`| Task instance side | _Optional_ Additional code for the task|
 |`status`|TaskView instance side|Success or Failure|
 |`correctAnswer`|Task instance side|object which will be compared with Userinput to verify the correctness of the Input, different type of Object for each Task-Type|
+
 
 The first three parts have fixed positions on the TaskView Morph. As well as the `Submit-Button` that is created in TaskView.
 
