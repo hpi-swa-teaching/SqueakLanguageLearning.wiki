@@ -12,7 +12,7 @@ Each Task-Type has
 |`correctAnswer`|Task instance side|object which will be compared with Userinput to verify the correctness of the Input, different type of Object for each Task-Type|
 
 
-The first three parts have fixed positions on the TaskView Morph. As well as the `Submit-Button` that is created in TaskView.
+The first four parts have fixed positions on the TaskView Morph. As well as the `Submit-Button` that is created in TaskView.
 
 When the `Submit-Button` is pressed, it calls `verifyAnswer` on the TaskView Instance, which then prepares all necessary information and passes it to the Task Instance, which actually verifies the information.
 
