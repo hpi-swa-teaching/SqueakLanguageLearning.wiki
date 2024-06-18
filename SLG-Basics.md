@@ -10,4 +10,4 @@ In the Squeak-Menubar go to Apps -> SqueakLingo.
 
 
 # Domain Model for Squeak Language Learning App
-![SWT-Page-2 drawio](https://github.com/hpi-swa-teaching/SqueakLanguageLearning/assets/51380228/959c46db-a9ab-49d0-a045-d00771d271d4)
+![SWT-Page-2 drawio-2](https://github.com/hpi-swa-teaching/SqueakLanguageLearning/assets/51380228/b29be692-4490-4898-9d1e-527ea02d51b2)
