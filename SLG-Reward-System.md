@@ -1,1 +1,1 @@
-a
+User can earn score for completing tasks, as well as badges that are given for completing the whole topic / subtopic.
