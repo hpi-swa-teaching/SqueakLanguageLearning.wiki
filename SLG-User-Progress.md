@@ -1,7 +1,7 @@
 User progress updates upon task completion. 
 
 ### Record of completed tasks
-`SLGUserProgress` class handles the progress of a user. It provides methods such as `markTaskAsCompleted`, `updateScore`, `updateSubtopicScore` and `updateTopicScore` to manipulate the progress.
+`SLGUserProgress` class handles the progress of a user. This class contains a set of ids of completed tasks (which basically is a progress of a user) and provides methods such as `markTaskAsCompleted`, `updateScore`, `updateSubtopicScore` and `updateTopicScore` to manipulate the progress. 
 
 
 ### Score updating mechanism
