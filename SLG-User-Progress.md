@@ -1,1 +1,1 @@
-a
+User progress updates upon task completion. The `checkResult` method in `SLGTaskView` triggers an event, which is handled by model classes. `SLGSubtopic` and `SLGTopic` observe #taskCompleted, verify completion, and trigger update of the view if needed.
