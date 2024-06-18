@@ -5,4 +5,4 @@ User progress updates upon task completion.
 
 
 ### Score updating mechanism
-When you successfully submitted the task, `checkResult` method within `SLGTaskView` triggers an event, which is handled by a model (cause each task view has a corresponding task object). `SLGSubtopic` and `SLGTopic` observe `#taskCompleted`, verify completion (using methods `isCompleted`, `onSubtopicCompleted` and `onTopicCompleted`), and trigger update of the view if needed.
+When you've successfully submitted the task, `checkResult` method within `SLGTaskView` triggers an event, which is handled by a model (cause each task view has a corresponding task object). `SLGSubtopic` and `SLGTopic` observe `#taskCompleted`, verify completion (using methods `isCompleted`, `onSubtopicCompleted` and `onTopicCompleted`), and trigger update of the view if needed.
