@@ -16,6 +16,9 @@ Route to a specific page:
 navigateTo: "/home"
 ```
 
-All pages have access to the `navigateTo: ...` method.
+### Navigate back
+There is also a method called `navigateBack` which returns to the previous page. This is implemented as a stack. Everytime we navigate, we add a page to the stack. This means the page which is visible is always on top of the stack. This means navigating back means popping the stack.
 
+All pages have access to the `navigateTo: ...` and `navigateBack` method.
 The router is passed as part of `SLGMainController` to all the pages.
+
