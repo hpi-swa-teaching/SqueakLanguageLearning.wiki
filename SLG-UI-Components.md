@@ -72,3 +72,10 @@ SLGText new
     setText: 'Hello World! Hello World! Hello World! Hello World! Hello World! Hello World! Hello World!';
     width: 400.
 ```
+
+# SLGCarousel : Morph
+This class is a morph which displays a list of morphs as a so called "carousel". A carousel is a UI component which displays only one morph of the list at the time and let's the implementor call a next and back method to iterate over the the morph list.
+```smalltalk
+SLGCarousel new
+    initializeWithMorphs:{morph1.morph2.morph3}.
+```
