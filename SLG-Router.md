@@ -34,13 +34,13 @@ router := SLGRouter new.
 router addRouteWithPath: '/home' withPage: Morph new.
 router addRouteWithPath: '/home/subpage1' withPage: Morph new.
 
-" Show homepage "
+" Shows homepage "
 router navigateTo: '/home'. 
 
-" Hide homepage show subpage "
+" Hides homepage and  shows subpage "
 router navigateTo: '/home/subpage1'.
 
-" Hide subpage and show homepage "
+" Hides subpage and shows homepage "
 router navigateBack.
 ```
 
