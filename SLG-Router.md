@@ -13,12 +13,34 @@ Everything this Router does is showing and hiding pages.
 
 Route to a specific page:
 ```smalltalk
-navigateTo: "/home"
+navigateTo: '/home'
 ```
 
 ### Navigate back
-There is also a method called `navigateBack` which returns to the previous page. This is implemented as a stack. Everytime we navigate, we add a page to the stack. This means the page which is visible is always on top of the stack. This means navigating back means popping the stack.
+There is also a method called `navigateBack` which returns to the previous page. This is implemented as a stack. Each time we navigate, we add a page to the stack. This means the page which is visible is always on top of the stack. This means navigating back means popping the stack.
+
+### Updating a page on `navigateTo`
+When we navigate to a page we potentially want it to update some of it's UI components. The router tries to call a method named `refresh` in case the page has this method implemented. A `refresh` method is optionally.
 
 All pages have access to the `navigateTo: ...` and `navigateBack` method.
 The router is passed as part of `SLGMainController` to all the pages.
+
+### Example Code
+```smalltalk
+| router |
+router := SLGRouter new.
+
+" Register routes "
+router addRouteWithPath: '/home' withPage: Morph new.
+router addRouteWithPath: '/home/subpage1' withPage: Morph new.
+
+" Show homepage "
+router navigateTo: '/home'. 
+
+" Hide homepage show subpage "
+router navigateTo: '/home/subpage1'.
+
+" Hide subpage and show homepage "
+router navigateBack.
+```
 
