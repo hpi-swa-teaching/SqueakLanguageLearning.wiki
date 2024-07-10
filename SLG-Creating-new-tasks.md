@@ -11,4 +11,4 @@ All lessons of every topic are collected in a dictionary `lessonsForSubtopic`, w
 Navigate to the last task within chosen subtopic and call a constructor for chosen type of task, fill it with required data.
 
 ### How to add a new topic?
-
+To add a new topic add a new element to `topics`-array within `initialize` method of `SLGDataAccessService`.
