@@ -13,4 +13,5 @@ In the Squeak-Menubar go to Apps -> SqueakLingo.
 ![SWT-Page-2 drawio-2](https://github.com/hpi-swa-teaching/SqueakLanguageLearning/assets/51380228/b29be692-4490-4898-9d1e-527ea02d51b2)
 
 ## Class Overview
-![UML_final3](https://github.com/hpi-swa-teaching/SqueakLanguageLearning/assets/130765617/3d8e52d9-3bfe-4124-aa53-455d1873a063)
+![UML_komplett](https://github.com/hpi-swa-teaching/SqueakLanguageLearning/assets/130765617/e1fbcec0-7008-48c6-b680-6904670bb2cb)
+
